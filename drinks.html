@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Breakfast - Savoria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>مشاريب</h1>
+</header>
+
+<section class="section">
+    <div class="cards" id="menuContainer"></div>
+</section>
+
+<script src="data.js"></script>
+
+<script>
+const container = document.getElementById("menuContainer");
+
+menuData.drinkes.forEach(item => {
+    container.innerHTML += `
+        <div class="card">
+            <h3>${item.name}</h3>
+            <p>${item.desc}</p>
+            <p class="price">${item.price}</p>
+        </div>
+    `;
+});
+</script>
+
+</body>
+</html>

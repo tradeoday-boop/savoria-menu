@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Savoria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER 20% ===== -->
+<header>
+    <h1>Savoria</h1>
+    <p>Coffee & Restaurant</p>
+</header>
+
+<!-- ===== CATEGORIES 50% ===== -->
+<section class="section categories">
+    <h2>الأصناف</h2>
+    <div class="cards">
+        <div class="card" onclick="goTo('breakfast.html')">افطار</div>
+        <div class="card" onclick="goTo('meals.html')">وجبات</div>
+        <div class="card" onclick="goTo('sandoish.html')">ساندوتشات</div>
+        <div class="card" onclick="goTo('appetizers.html')">مقبلات</div>
+        <div class="card" onclick="goTo('salads.html')">سلطات</div>
+        <div class="card" onclick="goTo('drinks.html')">مشاريب</div>
+        <div class="card" onclick="goTo('desserts.html')">حلو</div>
+    </div>
+</section>
+
+<!-- ===== CONTACT 15% ===== -->
+<section class="section">
+    <h2>تواصل معنا</h2>
+    <p>📞 0599539596</p>
+    <p>📍غزة الرمال بجوار بالميرا</p>
+</section>
+
+<!-- ===== FEEDBACK 15% ===== -->
+<section class="section">
+    <h2>شكوى أو اقتراح</h2>
+    <textarea style="width:100%;height:100px;"></textarea>
+    <button style="margin-top:10px;padding:10px 20px;">إرسال</button>
+</section>
+
+<footer>
+    © 2026 Savoria
+</footer>
+
+<script>
+function goTo(page){
+    window.location.href = page;
+}
+</script>
+
+</body>
+</html>
